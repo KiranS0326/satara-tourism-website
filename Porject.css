@@ -1,0 +1,374 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*{
+ margin: 0;
+ padding: 0;
+ overflow-x: hidden;
+ 
+}
+body::-webkit-scrollbar{
+  display: none;
+}
+/* First page */
+.main{
+    height: 800px;
+    width: 100vw;
+    background-color: rgb(184, 190, 196);
+    background-image: url("https://i.pinimg.com/originals/5b/99/c2/5b99c2c0864289eb0eee1fa665406131.gif");
+    filter: contrast(150%) brightness(140%);
+    background-repeat: no-repeat;
+    /* background-attachment: fixed; */
+    background-size: cover;
+    display: flex;
+    position: relative;
+    overflow: hidden;
+}
+.mainname{
+    height: 350px;
+    width: 60%;
+    margin: 120px auto 0;     
+    text-align: center;
+    /* border: 1px solid; */
+    /* margin-top: 120px;
+    margin-left: 600px; */
+    position: absolute;
+    font-family: "Poppins", sans-serif;
+    font-size: 55px;
+    color: white;
+    font-weight: bold;
+    background: linear-gradient(to right, #ffcf33, #ff9a00, #ff6a00, #ff3c00);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+span{
+    margin-left: 400px;
+    margin-bottom: 300px;
+}
+.navbar{
+       height: 100px;
+        width: 100%;               
+        background-color: white;
+        display: flex;
+        gap: 1.5rem;
+        align-items: center;
+        justify-content: flex-end;
+        position: fixed;
+        top: 0px;
+        left: 0;
+        border-bottom: 5px solid orangered;
+        z-index: 1;
+}
+.navelement{
+     font-weight: 600;
+     text-decoration: none;
+     margin-right: 20px;
+     color: #164f7c;
+       font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+}
+.navelement:hover{
+  color: orangered;          
+  /* background-color: #ffb400; */
+  cursor: pointer; 
+}
+#logo{
+    margin-right: auto;
+    border-radius: 50px;
+}
+
+
+/* Second page */
+
+.second{
+    height: 650px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+/* .head{
+    justify-content: center;
+
+} */
+#secondHead{
+    height: 80px;
+    width: 400px;
+    /* border: 1px solid; */
+    text-align: center;
+    color: #164f7c;
+    margin-top: 30px;
+    font-weight: bold;
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+  
+  
+}
+#hr{
+    margin-top: 20px;
+   margin-bottom: 20px; 
+   border: 1.5px solid orangered;
+}
+.container{
+    height: 440px;
+    width: 80%;
+    /* border: 1px solid; */
+    /* margin: 50px 50px 50px 50px; */
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    position: relative;
+    /* z-index: -2; */
+    /* justify-content: space-evenly; */
+
+}
+.exploreimg{
+    position: relative;
+    width: 250px;
+    height: 400px;
+    overflow: hidden;
+    font-family: Cambria, "Hoefler Text", "Liberation Serif", Times, "Times New Roman", "serif";
+    border-radius: 15px;
+    justify-content: space-evenly;
+    cursor: pointer;
+    border-radius: 15px;
+    /* position: absolute; */
+ 
+}
+
+.img2{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+       /* z-index: -1; */
+    /* display: block; */
+    transition: transform 0.5s ease, filter 0.5s ease;
+}
+.img2:hover{
+    transform: scale(1.1);
+    filter: grayscale(100%);
+    transition: 0.5s all ease-in-out;
+    position:absolute;
+    /* display: flex; */   
+}
+.text-overlap{
+  position: absolute;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+ 
+}
+ /* Start of 3rd page */
+
+ .about{
+    height: 700px;
+    width: 100%;
+    background-image: url("https://dynamic-media-cdn.tripadvisor.com/media/photo-o/04/a0/66/dc/thoseghar-waterfall.jpg?w=1400&h=1400&s=1");
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    /* border: 1px solid; */
+    display: flex;
+    /* position: sticky;
+    top: 100px; */
+    flex-direction: row;
+    overflow: hidden;
+    position: relative;
+    
+    
+    /* justify-content: center;
+    align-items: center; */
+    
+ }
+ #About{
+    height: 100%;
+    width: 100%;
+    /* object-fit: cover;
+    position: sticky;
+    top: 100;
+    left: 0; */
+ }
+ .aboutsatara{
+    height: 550px;
+    width: 520px;border: 1px solid white;
+    position: absolute;
+    margin: 90px 0px 0px 225px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+    /* overflow-y: auto; */
+ }
+ .reach{
+    height: 550px;
+    width: 430px;border: 1px solid white;
+    position: absolute;
+    margin: 90px 35px 0px 880px;
+    background: white;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 15px;
+ }
+ .contentsatara{
+    height: 100%;
+    width: 90%;
+    /* border: 1px solid; */
+    
+ }
+ #hr2{
+     border: 1.5px solid orangered;
+     margin-right: 220px;
+ }
+ #Head2{
+  text-transform: uppercase;
+  color: #164f7c;
+  position: sticky;
+  top: 100px;
+ }
+ #AboutText{
+    font-size: 15px;
+    text-transform: none;
+    color: black;
+     font-family: "Poppins", sans-serif;
+     font-weight: 300;
+
+ }
+ .contentreach{
+    height: 90%;
+    width: 90%;
+ }
+ #hr3{
+     border: 1.5px solid orangered;
+     margin-right: 120px;
+ }
+
+/* Emd  of 3rd page */
+
+
+
+
+/* Start of 4th page */
+ .service {
+  padding: 3rem 5%;
+  background-color: #f9f9f9;
+  text-align: center;
+}
+
+#our {
+  font-size: 2rem;
+  color: #164f7c;
+  text-transform: uppercase;
+  margin-bottom: 1rem;
+}
+
+#hr4 {
+  width: 300px;
+  height: 3px;
+  background: orangered;
+  border: none;
+  margin: auto;
+  margin-top: 0.5rem;
+}
+
+.new2 {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+.service-box {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  width: 300px;
+  transition: transform 0.3s;
+}
+
+.service-box:hover {
+  transform: translateY(-5px);
+}
+
+.service-box img {
+  width: 80px;
+  height: 80px;
+  border-radius: 100px;
+  margin-bottom: 1rem;
+}
+
+.service-box h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.service-box p {
+  font-size: 1rem;
+  color: #555;
+}
+
+/* End of 4th page */
+
+/* Start of footre page */
+
+
+
+
+ .footer {
+  background-color: white;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #000;
+  border-top: 1px solid #ccc;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-about, .footer-links {
+  /* height: 200px;
+  width: 100px; */
+  /* border: 1px solid; */
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-logo img {
+  width: 250px;
+}
+
+.footer-links p {
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+.social {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.social-icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.1);
+}

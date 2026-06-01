@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Top Destinations</title>
+    <link rel="stylesheet" href="./Nav.css" />
+    <link rel="stylesheet" href="./Footer.css" />
+    <style>
+      body::-webkit-scrollbar {
+        display: none;
+      }
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        background-color: white;
+        padding-top: 100px;
+      }
+
+      h1 {
+        text-align: center;
+        font-size: 36px;
+        color: #1a3c6b;
+        margin-top: 40px;
+      }
+
+      hr {
+        width: 350px;
+        height: 3px;
+        background: orangered;
+        border: none;
+        margin: 10px auto 30px auto;
+      }
+
+      .container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .card {
+        position: relative;
+        width: 250px;
+        height: 160px;
+        margin: 10px;
+        overflow: hidden;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      .card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: 0.3s ease;
+      }
+
+      .card:hover img {
+        transform: scale(1.05);
+      }
+
+      .card .title {
+        position: absolute;
+        bottom: 0;
+        background: rgba(0, 100, 0, 0.6);
+        width: 100%;
+        color: white;
+        font-weight: bold;
+        padding: 10px;
+        text-align: center;
+        font-size: 16px;
+      }
+      /* .navelement {
+        font-weight: 600;
+      } */
+    </style>
+  </head>
+  <body>
+    <nav class="navbar" id="nav">
+      <img
+        src="https://sataratourism.org/images/logo.jpg"
+        alt=""
+        height="80%"
+        width="100px"
+        id="logo"
+      />
+      <a href="Porject2Html+Css.html" class="navelement">HOME</a>
+      <a href="Destination.html" class="navelement">DESTINATION</a>
+      <a href="Packeage.html" class="navelement">PACKAGES</a>
+      <a href="Gallery.html" class="navelement">GALLERY</a>
+      <a href="contact.html" class="navelement">CONTACT</a>
+      <a href="login.html" class="navelement">LOGIN</a>
+    </nav>
+    <h1>TOP DESTINATIONS</h1>
+    <hr />
+
+    <div class="container">
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Mahabaleshwar"
+        target="_blank"
+      >
+        <img
+          src="./Assets/MAHABALESWAR.jpg"
+          alt="Mahabaleshwar"
+        />
+        <div class="title">MAHABALESHWAR</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Kaas_plateau"
+        target="_blank"
+      >
+        <img src="./Assets/Kaas Pathar.jpg" alt="Kas Pathar" />
+        <div class="title">KAS PATHAR</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Tapola"
+        target="_blank"
+      >
+        <img src="./Assets/Thoseghar.JPG" alt="Tapola" />
+        <div class="title">BAMNOLI-TAPOLA</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Ajinkyatara"
+        target="_blank"
+      >
+        <img
+          src="./Assets/AjinkayTara.webp"
+          alt="Ajinkyatara Fort"
+        />
+        <div class="title">AJINKYATARA FORT</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Thoseghar_Waterfalls"
+        target="_blank"
+      >
+        <img src="./Assets/Thoseghar.jpg" alt="Thoseghar" />
+        <div class="title">THOSEGHAR</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Pratapgad"
+        target="_blank"
+      >
+        <img src="./Assets/Pratapgad.jpg" alt="Pratapgad" />
+        <div class="title">PRATAPGAD FORT</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Satara_district,_Maharashtra#Tourist_attractions"
+        target="_blank"
+      >
+        <img
+          src="./Assets/ozarde waterfall.webp"
+          alt="Ozarde Waterfall"
+        />
+        <div class="title">OZARDE WATERFALL</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Pateshwar"
+        target="_blank"
+      >
+        <img src="./Assets/Pateshwar temple.jpg" alt="Pateshwar" />
+        <div class="title">PATESHWAR TEMPLE</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Vajrai_Waterfall"
+        target="_blank"
+      >
+        <img
+          src="./Assets/Vajrai.jpg"
+          alt="Vajrai Waterfall"
+        />
+        <div class="title">VAJRAI WATERFALL</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Vasota_Fort"
+        target="_blank"
+      >
+        <img
+          src="./Assets/Vasota.jpg"
+          alt="Vasota Trekking"
+        />
+        <div class="title">VASOTA TREKING</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Panchgani"
+        target="_blank"
+      >
+        <img src="./Assets/Panchghani Hill.jpg" alt="Panchgani" />
+        <div class="title">PANCHGANI</div>
+      </a>
+      <a
+        class="card"
+        href="https://en.wikipedia.org/wiki/Mahuli_Fort"
+        target="_blank"
+      >
+        <img src="./Assets/Mahuli fort.jpg" alt="Mahuli" />
+        <div class="title">MAHULI</div>
+      </a>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Left Section -->
+        <div class="footer-about">
+          <h3>ABOUT SATARA</h3>
+          <p>
+            Each region has its own unique history, traditions, lifestyles, and
+            this is where citizens from all over the world are constantly
+            transmitting it from one generation to the next generation.
+          </p>
+          <br />
+          <small>&copy; Copyright 2025 ‑ 2026 |</small><br />
+          <small>All Rights Reserved @ Kiran G. Shidruk</small>
+        </div>
+
+        <!-- Center Logo -->
+        <div class="footer-logo">
+          <img
+            src="https://sataratourism.org/images/logo.jpg"
+            alt="Satara Tourism Logo"
+          />
+        </div>
+
+        <!-- Right Section -->
+        <div class="footer-links">
+          <h3>QUICK LINKS</h3>
+          <p>
+            Home | About us | See & Do | How to Reach | Festival & Events |
+            Travel & Stay | Humans of Satara | Social Organizations | Photo
+            Gallery | Video Gallery
+          </p>
+          <br />
+          <p class="stay">STAY CONNECTED WITH US ‑</p>
+          <div class="social">
+            <a href="https://www.facebook.com/kiran.shidruk.71" target="_blank">
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+                alt="Facebook"
+                class="social-icon"
+              />
+            </a>
+            <a
+              href="https://www.instagram.com/mr.kiranshidruk_0326/?__pwa=1#"
+              target="_blank"
+            >
+              <img
+                src="https://cdn-icons-png.flaticon.com/512/733/733558.png"
+                alt="Instagram"
+                class="social-icon"
+              />
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

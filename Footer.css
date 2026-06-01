@@ -1,0 +1,54 @@
+/* Start of footre page */
+
+
+
+
+ .footer {
+  background-color: white;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #000;
+  border-top: 1px solid #ccc;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.footer-about, .footer-links {
+  /* height: 200px;
+  width: 100px; */
+  /* border: 1px solid; */
+  flex: 1;
+  min-width: 250px;
+}
+
+.footer-logo img {
+  width: 250px;
+}
+
+.footer-links p {
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+.social {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.social-icon {
+  width: 30px;
+  height: 30px;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: scale(1.1);
+}
